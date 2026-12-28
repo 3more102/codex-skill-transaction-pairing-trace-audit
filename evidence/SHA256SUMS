@@ -1,0 +1,9 @@
+ee8fc02e68fe7c896fba96c206885569c3f01d94eed820b91316aa2e98f8deaf  ./.agents/skills/transaction-pairing-trace-audit/SKILL.md
+5942610a7307f922af87276b547b467e3c7ffd7e36e38ca00bd0271fd24e7a44  ./.agents/skills/transaction-pairing-trace-audit/references/contract.md
+b4e59d66f0aff3f909a633a6ac0287b7b74c2c7a31234d70e617d00ad94f4676  ./.agents/skills/transaction-pairing-trace-audit/scripts/audit.py
+862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793  ./.gitignore
+29c57b0002e70e5e1acbcd971099e8c1f1fbe445490c8020c1ed641c04d0faca  ./README.md
+1486a83f2b1a831766980663c97bf055aaeb6aa6c63a44dfb507ea39038f299e  ./examples/out-of-order.json
+98f670f9f7cfc0e91454ac985c74427851b8e7b8ca8de40b97c14486d94f6986  ./examples/partial-window.json
+7fd66bb69c53196b9ceecd249eff204faa88a861464c76af096f89e6631afc22  ./examples/violations.json
+ad4cdb8d3eed9198b248f63324d3db8f90a762fe20f534a5762a6eb1ef376c93  ./tests/test_audit.py

@@ -1,0 +1,44 @@
+test_bound_equality (test_audit.AuditTests.test_bound_equality) ... ok
+test_determinism (test_audit.AuditTests.test_determinism) ... ok
+test_directory_rejected (test_audit.AuditTests.test_directory_rejected) ... ok
+test_duplicate_json_key (test_audit.AuditTests.test_duplicate_json_key) ... ok
+test_duplicate_req_first_retained (test_audit.AuditTests.test_duplicate_req_first_retained) ... ok
+test_duplicate_response (test_audit.AuditTests.test_duplicate_response) ... ok
+test_empty_full (test_audit.AuditTests.test_empty_full) ... ok
+test_empty_partial_end (test_audit.AuditTests.test_empty_partial_end) ... ok
+test_empty_partial_start (test_audit.AuditTests.test_empty_partial_start) ... ok
+test_event_limit (test_audit.AuditTests.test_event_limit) ... ok
+test_exact_large_ticks (test_audit.AuditTests.test_exact_large_ticks) ... ok
+test_example_fail (test_audit.AuditTests.test_example_fail) ... ok
+test_example_partial (test_audit.AuditTests.test_example_partial) ... ok
+test_fifo_rejected_without_writer (test_audit.AuditTests.test_fifo_rejected_without_writer) ... ok
+test_forbidden_reuse (test_audit.AuditTests.test_forbidden_reuse) ... ok
+test_invalid_documents (test_audit.AuditTests.test_invalid_documents) ... ok
+test_invalid_utf8 (test_audit.AuditTests.test_invalid_utf8) ... ok
+test_late_outstanding_partial (test_audit.AuditTests.test_late_outstanding_partial) ... ok
+test_late_pair (test_audit.AuditTests.test_late_pair) ... ok
+test_malformed (test_audit.AuditTests.test_malformed) ... ok
+test_missing (test_audit.AuditTests.test_missing) ... ok
+test_nonfinite_constants (test_audit.AuditTests.test_nonfinite_constants) ... ok
+test_ooo_channels_reuse (test_audit.AuditTests.test_ooo_channels_reuse) ... ok
+test_orphan (test_audit.AuditTests.test_orphan) ... ok
+test_outstanding_partial (test_audit.AuditTests.test_outstanding_partial) ... ok
+test_partial_known_duplicate (test_audit.AuditTests.test_partial_known_duplicate) ... ok
+test_partial_start_unassessed (test_audit.AuditTests.test_partial_start_unassessed) ... ok
+test_pending_bound_equality (test_audit.AuditTests.test_pending_bound_equality) ... ok
+test_premature (test_audit.AuditTests.test_premature) ... ok
+test_premature_no_future_match (test_audit.AuditTests.test_premature_no_future_match) ... ok
+test_reuse_same_tick_requests_first (test_audit.AuditTests.test_reuse_same_tick_requests_first) ... ok
+test_reuse_same_tick_response_first (test_audit.AuditTests.test_reuse_same_tick_response_first) ... ok
+test_same_tick_record_order (test_audit.AuditTests.test_same_tick_record_order) ... ok
+test_same_tick_request_first (test_audit.AuditTests.test_same_tick_request_first) ... ok
+test_seeded_independent_oracle (test_audit.AuditTests.test_seeded_independent_oracle) ... ok
+test_size_limit (test_audit.AuditTests.test_size_limit) ... ok
+test_symlink_rejected (test_audit.AuditTests.test_symlink_rejected) ... ok
+test_wrong_channel (test_audit.AuditTests.test_wrong_channel) ... ok
+test_zero_bound (test_audit.AuditTests.test_zero_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 1.369s
+
+OK

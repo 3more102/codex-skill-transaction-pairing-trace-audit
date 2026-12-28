@@ -1,0 +1,49 @@
+{
+  "end_complete": true,
+  "end_tick": 12,
+  "event_count": 8,
+  "id_reuse": true,
+  "issues": [],
+  "max_latency_ticks": 8,
+  "outstanding": [],
+  "pairs": [
+    {
+      "channel": "read",
+      "latency_ticks": 2,
+      "request_event": 2,
+      "response_event": 4,
+      "transaction_id": "B"
+    },
+    {
+      "channel": "write",
+      "latency_ticks": 4,
+      "request_event": 3,
+      "response_event": 5,
+      "transaction_id": "A"
+    },
+    {
+      "channel": "read",
+      "latency_ticks": 7,
+      "request_event": 1,
+      "response_event": 6,
+      "transaction_id": "A"
+    },
+    {
+      "channel": "read",
+      "latency_ticks": 4,
+      "request_event": 7,
+      "response_event": 8,
+      "transaction_id": "A"
+    }
+  ],
+  "run_id": "synthetic-demo",
+  "same_tick": "record-order",
+  "scope": [
+    "read",
+    "write"
+  ],
+  "start_empty": true,
+  "start_tick": 0,
+  "status": "pass",
+  "unassessed": []
+}

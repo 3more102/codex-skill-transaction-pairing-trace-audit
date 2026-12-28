@@ -1,0 +1,34 @@
+{
+  "end_complete": false,
+  "end_tick": 20,
+  "event_count": 2,
+  "id_reuse": true,
+  "issues": [],
+  "max_latency_ticks": null,
+  "outstanding": [
+    {
+      "age_ticks": 5,
+      "channel": "read",
+      "request_event": 2,
+      "transaction_id": "pending"
+    }
+  ],
+  "pairs": [],
+  "run_id": "synthetic-partial",
+  "same_tick": "record-order",
+  "scope": [
+    "read"
+  ],
+  "start_empty": false,
+  "start_tick": 10,
+  "status": "partial",
+  "unassessed": [
+    {
+      "channel": "read",
+      "code": "unassessed_leading_response",
+      "event": 1,
+      "tick": 11,
+      "transaction_id": "earlier"
+    }
+  ]
+}

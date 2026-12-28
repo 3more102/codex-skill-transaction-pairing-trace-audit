@@ -1,0 +1,86 @@
+{
+  "end_complete": true,
+  "end_tick": 20,
+  "event_count": 7,
+  "id_reuse": true,
+  "issues": [
+    {
+      "channel": "read",
+      "code": "premature_response",
+      "event": 1,
+      "tick": 1,
+      "transaction_id": "A"
+    },
+    {
+      "channel": "read",
+      "code": "duplicate_request",
+      "event": 3,
+      "first_request_event": 2,
+      "tick": 3,
+      "transaction_id": "A"
+    },
+    {
+      "channel": "read",
+      "code": "latency_exceeded",
+      "latency_ticks": 6,
+      "request_event": 2,
+      "response_event": 4,
+      "transaction_id": "A"
+    },
+    {
+      "channel": "read",
+      "code": "duplicate_response",
+      "event": 5,
+      "tick": 9,
+      "transaction_id": "A"
+    },
+    {
+      "channel": "read",
+      "code": "orphan_response",
+      "event": 7,
+      "tick": 11,
+      "transaction_id": "C"
+    },
+    {
+      "age_ticks": 10,
+      "channel": "read",
+      "code": "missing_response",
+      "request_event": 6,
+      "transaction_id": "B"
+    },
+    {
+      "age_ticks": 10,
+      "channel": "read",
+      "code": "outstanding_latency_exceeded",
+      "request_event": 6,
+      "transaction_id": "B"
+    }
+  ],
+  "max_latency_ticks": 5,
+  "outstanding": [
+    {
+      "age_ticks": 10,
+      "channel": "read",
+      "request_event": 6,
+      "transaction_id": "B"
+    }
+  ],
+  "pairs": [
+    {
+      "channel": "read",
+      "latency_ticks": 6,
+      "request_event": 2,
+      "response_event": 4,
+      "transaction_id": "A"
+    }
+  ],
+  "run_id": "synthetic-failing",
+  "same_tick": "record-order",
+  "scope": [
+    "read"
+  ],
+  "start_empty": true,
+  "start_tick": 0,
+  "status": "fail",
+  "unassessed": []
+}

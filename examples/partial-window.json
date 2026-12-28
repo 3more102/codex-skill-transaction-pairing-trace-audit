@@ -1,0 +1,1 @@
+{"run_id":"synthetic-partial","scope":["read"],"start_tick":10,"end_tick":20,"start_empty":false,"end_complete":false,"same_tick":"record-order","id_reuse":true,"events":[{"tick":11,"kind":"response","channel":"read","transaction_id":"earlier"},{"tick":15,"kind":"request","channel":"read","transaction_id":"pending"}]}
